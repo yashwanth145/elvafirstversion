@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "elva",
+    "splash":{
+      "image":"./assets/images/ICTPL_image.png",
+      "resizeMode":"contain",
+      "backgroundColor":"#000000"
+    },
+    "slug": "elva",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/ICTPL_image.png",
+    "scheme": "elva",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/ICTPL_image.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/ICTPL_image.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/ICTPL_image.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
